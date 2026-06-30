@@ -1,16 +1,85 @@
-# React + Vite
+# Simple Gallery Web App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A lightweight and clean React-based photo gallery application built with Vite. Browse through a collection of random photos with easy navigation controls.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 🖼️ **Photo Display** - View beautiful random photos in a clean, centered layout
+- ⬅️ ➡️ **Navigation** - Previous and Next buttons to browse through the gallery
+- ⚡ **Fast & Lightweight** - Built with Vite for quick development and optimized builds
+- 📱 **Responsive Design** - Works seamlessly on desktop and mobile devices
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** - UI library for building interactive components
+- **Vite** - Modern build tool and development server with HMR (Hot Module Replacement)
+- **JavaScript/CSS** - For styling and functionality
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn package manager
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/chiagsapara405-source/simple-gallery-web-app.git
+cd simple-gallery-web-app
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm run dev
+```
+
+4. Open your browser and navigate to `http://localhost:5173` (or the URL shown in your terminal)
+
+## Usage
+
+- **View Photos** - The gallery displays random photos from the collection
+- **Navigate Forward** - Click the "Next" button to view the next photo
+- **Navigate Backward** - Click the "Previous" button to view the previous photo
+
+## Project Structure
+
+```
+simple-gallery-web-app/
+├── src/
+│   ├── App.jsx          # Main gallery component
+│   ├── App.css          # Styling for the gallery
+│   └── main.jsx         # Entry point
+├── public/              # Static assets
+├── index.html           # HTML template
+├── package.json         # Project dependencies
+└── vite.config.js       # Vite configuration
+```
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+This creates an optimized production build in the `dist` folder.
+
+## Preview Production Build
+
+```bash
+npm run preview
+```
+
+## License
+
+This project is open source and available under the MIT License.
+
+## Contributing
+
+Feel free to fork this project and submit pull requests for any improvements!
